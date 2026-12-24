@@ -45,9 +45,11 @@ Cards placed directly in `src/` go into the `My Anki Cards` deck and have no top
 
 ## Sources and licences
 
-The cards in `src/algorithms/math/binary-exponentiation/` and `src/algorithms/strings/rolling-hash/` are adapted from two articles on cp-algorithms, [Binary Exponentiation](https://cp-algorithms.com/algebra/binary-exp.html) and [String Hashing](https://cp-algorithms.com/string/string-hashing.html), which are licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The explanations are rewritten, and the Rust examples and diagrams are new. Under that licence these cards are shared under the same terms. They also refer to practice problems from the two articles by name; the problem texts belong to their sites.
+The cards in `src/algorithms/math/binary-exponentiation/`, `src/algorithms/math/divisors/` and `src/algorithms/strings/rolling-hash/` are adapted from three articles on cp-algorithms, [Binary Exponentiation](https://cp-algorithms.com/algebra/binary-exp.html), [Number of divisors / sum of divisors](https://cp-algorithms.com/algebra/divisors.html) and [String Hashing](https://cp-algorithms.com/string/string-hashing.html), which are licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The explanations are rewritten, and the Rust examples and diagrams are new. Under that licence these cards are shared under the same terms. They also refer to practice problems by name; the problem texts belong to their sites.
 
 The rolling hash cards use the form of the hash in which the degree-0 term comes last. The cp-algorithms article defines it the other way round, so those cards go beyond what the article covers.
+
+The divisor cards on overflow in the loop condition, on tables for every number up to `n`, on numbers with an odd number of divisors and on LeetCode 319 *Bulb Switcher* are not from the article.
 
 The cards in `src/algorithms/succinct/rise-rs/` describe how [rise-rs](https://github.com/AngeloSav/rise-rs) (Rossano Venturini and Angelo Savino, MIT licence) samples and encodes its lists, as of commit `0917123`. The constant names they quote come from its `src/config.rs`. The Rust examples are short versions written for the cards, not code copied from rise-rs.
 
